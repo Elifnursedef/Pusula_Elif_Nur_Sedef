@@ -1,0 +1,12 @@
+__pycache__/
+.ipynb_checkpoints/
+.env
+.venv
+venv/
+data/processed/*
+!data/processed/.gitkeep
+*.parquet
+*.csv
+*.xlsx
+.DS_Store
+Thumbs.db

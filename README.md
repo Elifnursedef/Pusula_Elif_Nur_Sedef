@@ -16,15 +16,15 @@ Keşifsel Veri Analizi (EDA) + Veri Ön İşleme → modellemeye hazır (temiz, 
 Pusula_Elif_Nur_Sedef/
 ├─ src/
 │ ├─ init.py
-│ ├─ preprocess.py # CLI: python -m src.preprocess ...
-│ ├─ utils.py # okuma/yazma + add_duplicate_diagnostics
-│ └─ features.py # OHE + multi-label + ops. rare-cap + winsorization
+│ ├─ preprocess.py                          # CLI: python -m src.preprocess ...
+│ ├─ utils.py                               # okuma/yazma + add_duplicate_diagnostics
+│ └─ features.py                            # OHE + multi-label + ops. rare-cap + winsorization
 ├─ notebooks/
-│ └─ 01_eda.ipynb # Keşifsel veri analizi
+│ └─ 01_eda.ipynb                           # Keşifsel veri analizi
 ├─ data/
 │ ├─ raw/
 │ │ └─ Talent_Academy_Case_DT_2025.xlsx
-│ └─ processed/ # İşlem sonrası çıktılar
+│ └─ processed/                             # İşlem sonrası çıktılar
 ├─ requirements.txt
 └─ README.md
 
